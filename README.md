@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey there, I'm Compass622 🎨
 
-<!--
-**Compass622/Compass622** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer. Ship small, ship often.
 
-Here are some ideas to get you started:
+> Minimal code, maximal vibes. | Mobile developer • Swift • German & English • reading papers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `TypeScript & Node.js` · `Python & Django` · `Python & SQL` · `Go & PostgreSQL` · `C++` · `Swift`
+
+### Spoken languages
+
+- Speaks Croatian, Hindi & a bit of Ukrainian
+
+### Quick intro
+
+- 🔭 Currently building a notes app
+- 📍 Based in Linz, Austria
+
+### Things I'm into
+
+- performance
+- side projects
+- self-hosting
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
